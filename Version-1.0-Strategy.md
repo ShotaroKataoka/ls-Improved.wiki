@@ -17,5 +17,8 @@
   - controlling view : number of files (#3)
 - 0.2.6 <-- manual install version
   - grep option (#2)
+  - `--` replace with `──` (#30)
 - 0.3.0
   - write description with colors (#4)
+- 0.3.1
+  - `--tree` option (#31)
