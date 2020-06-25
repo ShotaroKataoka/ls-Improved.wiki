@@ -14,8 +14,8 @@
   - controlling view : sort files (#16)
 - 0.2.5
   - controlling view : select {file only | directory only} mode (#1)
-- 0.2.6
-  - grep option (#2)
-- 0.2.7
   - controlling view : number of files (#3)
+- 0.2.6 <-- manual install version
+  - grep option (#2)
 - 0.3.0
+  - write description with colors (#4)
