@@ -10,9 +10,12 @@
 
 ## 2. Timeline for v1.0
 - 0.2.2 (6/25)
-- 0.3.0
+- 0.2.4
   - controlling view : sort files (#16)
-  - controlling view : number of files (#3)
+- 0.2.5
   - controlling view : select {file only | directory only} mode (#1)
+- 0.2.6
   - grep option (#2)
-- 0.4.0
+- 0.2.7
+  - controlling view : number of files (#3)
+- 0.3.0
