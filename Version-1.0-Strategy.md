@@ -15,9 +15,12 @@
 - 0.2.5
   - controlling view : select {file only | directory only} mode (#1)
   - controlling view : number of files (#3)
-- 0.2.6 <-- manual install version
+- 0.2.6
   - grep option (#2)
   - `--` replace with `──` (#30)
+- 0.2.7  <-- manual install version
+  - refactoring all code.
+  - make this stable of v2.
 - 0.3.0
   - write description with colors (#4)
 - 0.3.1
