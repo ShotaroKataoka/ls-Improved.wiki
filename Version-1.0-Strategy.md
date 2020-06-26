@@ -23,5 +23,9 @@
   - make this stable of v0.2.
 - 0.3.0
   - write description with colors (#4)
+  - write description with decoration (#33)
+  - create multi-line description from command line (#32)
 - 0.3.1
+  - test code (#9, #10)
+- 0.3.2
   - `--tree` option (#31)
