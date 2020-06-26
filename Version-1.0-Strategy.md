@@ -20,7 +20,7 @@
   - `--` replace with `──` (#30)
 - 0.2.7  <-- manual install version
   - refactoring all code.
-  - make this stable of v2.
+  - make this stable of v0.2.
 - 0.3.0
   - write description with colors (#4)
 - 0.3.1
