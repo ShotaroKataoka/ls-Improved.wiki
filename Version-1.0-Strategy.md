@@ -19,6 +19,7 @@
   - grep option (#2)
   - `--` replace with `──` (#30)
 - 0.2.7  <-- manual install version
+  - implement `-n` `-l` option
   - refactoring all code.
   - make this stable of v0.2.
 - 0.3.0
