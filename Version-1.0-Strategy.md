@@ -26,6 +26,7 @@
   - make this stable of v0.2.x
 - 0.3.0
   - write description with decoration (#33)
+  - custom sort function (#50)
 - 0.3.1
   - test code (#9, #10)
 - 0.3.2
