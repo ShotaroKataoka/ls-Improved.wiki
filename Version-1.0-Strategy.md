@@ -19,7 +19,7 @@
   - grep option (#2)
   - `--` replace with `──` (#30)
 - 0.2.7  <-- manual install version
-  - implement `-n` `-l` option
+  - implement `-n` option
   - refactoring all code.
   - write description with colors (#4)
   - create multi-line description from command line (#32)
