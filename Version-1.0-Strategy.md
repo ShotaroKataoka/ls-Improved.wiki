@@ -18,16 +18,14 @@
 - 0.2.6
   - grep option (#2)
   - `--` replace with `──` (#30)
-- 0.2.7  <-- manual install version
+- 0.3.0  <-- manual install version
   - implement `-n` option
   - refactoring all code.
   - write description with colors (#4)
   - create multi-line description from command line (#32)
-  - make this stable of v0.2.x
-- 0.3.0
+  - make this stable
+- 0.3.1
   - write description with decoration (#33)
   - custom sort function (#50)
-- 0.3.1
-  - test code (#9, #10)
 - 0.3.2
   - `--tree` option (#31)
