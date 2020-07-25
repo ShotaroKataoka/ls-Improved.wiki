@@ -25,7 +25,11 @@
   - create multi-line description from command line (#32)
   - make this stable
 - 0.3.1
-  - write description with decoration (#33)
-  - custom sort function (#50)
+  - add Text class (for future update)
+  - fix search function (under Text class)
 - 0.3.2
+  - write description with decoration (#33)
+- 0.3.3
+  - custom sort function (#50)
+- 0.3.4
   - `--tree` option (#31)
