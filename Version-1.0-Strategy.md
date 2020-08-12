@@ -25,11 +25,15 @@
   - create multi-line description from command line (#32)
   - make this stable
 - 0.3.1
-  - add Text class (for future update)
-  - fix search function (under Text class)
+  - add Text class (for future update) (#62)
+  - fix search function (under Text class) (#62)
+  - deal with ANSI escape code (#65)
 - 0.3.2
-  - write description with decoration (#33)
+  - implement **file description** (#64)
 - 0.3.3
-  - custom sort function (#50)
+  - write description with decoration (#33)
+  - write description with markdown (#63)
 - 0.3.4
+  - custom sort function (#50)
+- 0.3.5
   - `--tree` option (#31)
