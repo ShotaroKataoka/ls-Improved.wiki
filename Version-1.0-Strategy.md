@@ -32,7 +32,7 @@
 - 0.3.2 (manual install version)
   - implement **file description** (#64)
   - insert new line appropriate place (#60)
-  - mkdiri help command (cheat sheet)
+  - mkdiri help command (cheat sheet) (#76)
 - 0.3.3
   - custom sort function (#50)
 - 0.3.4
