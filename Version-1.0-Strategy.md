@@ -34,9 +34,9 @@
   - insert new line appropriate place (#60)
   - mkdiri help command (cheat sheet)
 - 0.3.3
+  - custom sort function (#50)
+- 0.3.4
   - write description with decoration (#33)
   - write description with markdown (#63)
-- 0.3.4
-  - custom sort function (#50)
 - 0.3.5
   - `--tree` option (#31)
