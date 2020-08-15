@@ -27,9 +27,12 @@
 - 0.3.1
   - add Text class (for future update) (#62)
   - fix search function (under Text class) (#62)
+  - make search function fuzzier (#58)
   - deal with ANSI escape code (#65)
 - 0.3.2
   - implement **file description** (#64)
+  - insert new line appropriate place (#60)
+  - mkdiri help command (cheat sheet)
 - 0.3.3
   - write description with decoration (#33)
   - write description with markdown (#63)
