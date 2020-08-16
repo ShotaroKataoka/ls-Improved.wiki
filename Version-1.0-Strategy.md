@@ -24,19 +24,19 @@
   - write description with colors (#4)
   - create multi-line description from command line (#32)
   - make this stable
-- 0.3.1
+- 0.3.1 <- 0.3.0b2
+- 0.4.0
   - add Text class (for future update) (#62)
   - fix search function (under Text class) (#62)
   - make search function fuzzier (#58)
   - deal with ANSI escape code (#65)
-- 0.3.2 (manual install version)
+- 0.5.0
   - implement **file description** (#64)
   - insert new line appropriate place (#60)
   - mkdiri help command (cheat sheet) (#76)
-- 0.3.3
+- 0.6.0
   - custom sort function (#50)
-- 0.3.4
-  - write description with decoration (#33)
+- 0.7.0
   - write description with markdown (#63)
-- 0.3.5
+- 0.8.0
   - `--tree` option (#31)
