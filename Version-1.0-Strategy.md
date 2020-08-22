@@ -34,6 +34,7 @@
   - implement **file description** (#64)
   - insert new line appropriate place (#60)
   - mkdiri help command (cheat sheet) (#76)
+  - customize color scheme (#82)
 - 0.6.0
   - custom sort function (#50)
 - 0.7.0
