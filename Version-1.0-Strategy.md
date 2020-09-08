@@ -35,9 +35,11 @@
   - insert new line appropriate place (#60)
   - mkdiri help command (cheat sheet) (#76)
   - customize color scheme (#82)
-- 0.6.0
+- 1.0.0
+  - python API
+- 1.1.0
   - custom sort function (#50)
-- 0.7.0
+- 1.2.0
   - write description with markdown (#63)
-- 0.8.0
+- 1.3.0
   - `--tree` option (#31)
