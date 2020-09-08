@@ -36,7 +36,7 @@
   - mkdiri help command (cheat sheet) (#76)
   - customize color scheme (#82)
 - 1.0.0
-  - python API
+  - python API(#83)
 - 1.1.0
   - custom sort function (#50)
 - 1.2.0
