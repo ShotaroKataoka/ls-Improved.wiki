@@ -30,16 +30,16 @@
   - fix search function (under Text class) (#62)
   - make search function fuzzier (#58)
   - deal with ANSI escape code (#65)
-- 0.5.0
+- 0.5
   - implement **file description** (#64)
   - insert new line appropriate place (#60)
   - mkdiri help command (cheat sheet) (#76)
-  - customize color scheme (#82)
-- 1.0.0
+- 1.0
   - python API(#83)
-- 1.1.0
+- 1.1
   - custom sort function (#50)
-- 1.2.0
+- 1.2
+  - customize color scheme (#82)
   - write description with markdown (#63)
-- 1.3.0
+- 1.3
   - `--tree` option (#31)
