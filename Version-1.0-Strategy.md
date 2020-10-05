@@ -32,6 +32,7 @@
   - deal with ANSI escape code (#65)
 - 0.5
   - implement **file description** (#64)
+  - support fzf (`-t` option. print selected description) (#87, #91)
   - insert new line appropriate place (#60)
   - mkdiri help command (cheat sheet) (#76)
 - 1.0
