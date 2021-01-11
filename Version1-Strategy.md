@@ -3,20 +3,25 @@
 - **Spec Status**: Draft
 
 # 1. Overview
+Rust implementation, which same feature as Python version.
+- Speed up.
+- Cross-platform.
+- Stand alone.
+- Customizable.
+- Maintain with CI.
+- Kawaii Display!
 
-## 1.1 Narrative
-
-## 1.2 What is shipping in v1
-ls-Improved Rust implementation same like Python-impl version behaviour.
-
+## 1.1 What is shipping in v1
+- Same feature as Python version.
+- Great rust implementation.
 
 ## 2. Timeline for v1.0
-Implement minimal behaviour within version alpha.
-- 1.0.0-a0 (a0.0, a0.1, a0.2)
-  - Implement minimal behaviour. (lsi, mkdiri, no-options)
-- 1.0.0-a1 (a1.0, a1.1, a1.2)
+Implement same feature as Python ver within version alpha.
+- 1.0.0-a0 (a0.0.0, a0.1.0, a0.2.0)
+  - Implement minimal feature. (lsi, mkdiri, no-options)
+- 1.0.0-a1 (a1.0.0, a1.1.0, a1.2.0)
   - Complete lsi.
-- 1.0.0-a2 (a2.0, a2.1, a2.2)
+- 1.0.0-a2 (a2.0.0, a2.1.0, a2.2.0)
   - Complete mkdiri.
 
 Make it stable within version beta.
