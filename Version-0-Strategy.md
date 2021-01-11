@@ -35,12 +35,12 @@
   - support fzf (`-t` option. print selected description) (#87, #91)
   - insert new line appropriate place (#60)
   - mkdiri help command (cheat sheet) (#76)
-- 1.0
-  - python API(#83)
-- 1.1
-  - custom sort function (#50)
-- 1.2
-  - customize color scheme (#82)
-  - write description with markdown (#63)
-- 1.3
-  - `--tree` option (#31)
+- ~1.0~  
+  - ~python API(#83)~
+- ~1.1~  
+  - ~custom sort function (#50)~  
+- ~1.2~  
+  - ~customize color scheme (#82)~  
+  - ~write description with markdown (#63)~  
+- ~1.3~  
+  - ~`--tree` option (#31)~  
