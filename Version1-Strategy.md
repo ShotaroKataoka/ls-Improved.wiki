@@ -11,7 +11,7 @@ Rust implementation, which same feature as Python version.
 - Maintain with CI.
 - Kawaii Display!
 
-## 1.1 What is shipping in v1
+## 1.1 What is shipping in v1.0
 - Same feature as Python version.
 - Great rust implementation.
 
