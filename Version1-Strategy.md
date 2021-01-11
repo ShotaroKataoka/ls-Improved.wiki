@@ -33,4 +33,4 @@ Make it stable within version beta.
 - release 1.0.0
 
 # Specification
-[Specification](Specification (Rust impl))
+[[Specification (Rust impl)]]
